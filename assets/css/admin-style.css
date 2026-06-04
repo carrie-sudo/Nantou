@@ -1,0 +1,132 @@
+
+/* 全局設定 */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: 'Noto Sans TC', sans-serif;
+  background: linear-gradient(135deg, #6a83d3, #a864a8);
+  color: #333;
+  min-height: 100vh;
+}
+
+/* layout */
+.layout {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+}
+
+/* sidebar */
+.sidebar {
+  width: 240px;
+  background: linear-gradient(180deg, #4e54c8, #8f6ed5);
+  color: white;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 2px 0 12px rgba(0, 0, 0, 0.2);
+}
+.sidebar h2 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  padding-bottom: 0.5rem;
+}
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.sidebar li {
+  padding: 0.6rem 1rem;
+  margin: 0.3rem 0;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background 0.2s ease;
+}
+.sidebar li:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+.sidebar li.active {
+  background: rgba(255, 255, 255, 0.25);
+  font-weight: bold;
+}
+.sidebar .logout-link {
+  margin-top: auto;
+  color: #fff;
+  font-size: 0.9rem;
+  text-decoration: underline;
+  padding-top: 1rem;
+}
+
+/* 主內容 */
+.main-content {
+  flex: 1;
+  padding: 2rem;
+  overflow-y: auto;
+}
+.header-bar h1 {
+  font-size: 1.8rem;
+  color: white;
+  margin-top: 0;
+  margin-bottom: 2rem;
+}
+.page h2 {
+  font-size: 1.4rem;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+/* 卡片 */
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+}
+
+/* 表格 */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+table th, table td {
+  padding: 0.6rem;
+  border-bottom: 1px solid #ccc;
+  text-align: left;
+}
+table th {
+  background: #f2f2f2;
+}
+table input[type="text"],
+table input[type="number"] {
+  width: 100%;
+  padding: 0.4rem;
+  font-size: 0.95rem;
+}
+.btn {
+  background: linear-gradient(to right, #ff7e5f, #feb47b);
+  color: white;
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* 頁面切換 */
+.page {
+  display: none;
+}
+.page.active {
+  display: block;
+}

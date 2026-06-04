@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>日月潭 - 南投觀光導覽</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <a href="nantou.php" class="back-button">← 回首頁</a>
+            <h1>日月潭</h1>
+        </div>
+
+        <div class="content">
+            <!-- 圖片和地圖並排區域 -->
+            <div class="content-wrapper">
+                <div class="image-section">
+                    <img src="img/日月潭.jpg" alt="日月潭風景">
+                </div>
+                
+                <div class="map-section">
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d116777.78606549531!2d120.8234861938534!3d23.843272012411052!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3468d5e076ee0005%3A0xec17a6fd5312a528!2z5pel5pyI5r2t!5e0!3m2!1szh-TW!2stw!4v1749226517597!5m2!1szh-TW!2stw" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-section">
+                <div class="hero-title">景點簡介</div>
+                <div class="hero-description">
+                   全台最大淡水湖泊「日月潭」位於南投魚池鄉，潭面碧綠加上群山圍繞，像一幅壯麗的山水畫。而日月潭環潭自行車道，也被CNN譽為「全球前十大最美的自行車路線」，沿途景色美得令人屏息。在日月潭也能搭乘環湖遊艇，將風光一覽盡收，愜意地往返潭邊三大碼頭，微風徐徐，聽船長講述日月潭的歷史與文化，彷彿進入世外桃源。
+                </div>
+            </div>
+
+            <!-- 詳情和附近景點區域 -->
+            <div class="info-wrapper">
+                <div class="info-left">
+                    <div class="info-card">
+                        <div class="info-card-title">
+                            <span>🚗</span>
+                            交通資訊
+                        </div>
+                        <div class="info-card-content">
+                            自行開車：國道3號名間交流道下，沿台21線直達日月潭。<br>
+                            大眾運輸：搭乘南投客運、統聯客運至日月潭站。
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-card-title">
+                            <span>📖</span>
+                            詳情
+                        </div>
+                        <div class="info-card-content">
+                            <div class="detail-item">
+                                <span class="detail-label">地址</span>
+                                <span class="detail-value">555南投縣魚池鄉</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">營業時間</span>
+                                <div class="detail-value">
+                                    全年開放
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-right">
+                    <div class="nearby-attractions">
+                        <div class="nearby-title">
+                            <span>🏞️</span>
+                            附近景點
+                        </div>
+                        <div class="attraction-list">
+                            <div class="attraction-item" onclick="location.href='attraction_拉魯島.html'">
+                                <img src="img/拉魯島.jpg" alt="拉魯島" >
+                                <div class="attraction-info">
+                                    <h4>拉魯島</h4>
+                                    <p class="attraction-location">魚池鄉 • 📍 自然景觀</p>
+                                    <div class="attraction-rating">⭐⭐⭐⭐☆</div>
+                                </div>
+                            </div>
+
+                            <div class="attraction-item" onclick="location.href='attraction_九族文化村.html'">
+                                <img src="img/九族文化村.jpg" alt="九族文化村" >
+                                <div class="attraction-info">
+                                    <h4>九族文化村</h4>
+                                    <p class="attraction-location">魚池鄉 • 📍 遊樂景區</p>
+                                    <div class="attraction-rating">⭐⭐⭐⭐☆</div>
+                                </div>
+                            </div>
+
+                           <div class="attraction-item" onclick="location.href='attraction_和菓森林.html'">
+                                <img src="img/和菓森林.jpg" alt="和菓森林" >
+                                <div class="attraction-info">
+                                    <h4>和菓森林 Hugosum</h4>
+                                    <p class="attraction-location">魚池鄉 • 📍 其他景點</p>
+                                    <div class="attraction-rating">⭐⭐⭐⭐☆</div>
+                                </div>
+                            </div>
+
+                        </div>
+                        
+                        <button class="more-button" onclick="location.href='nearby_attractions.php'">
+                            More
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
